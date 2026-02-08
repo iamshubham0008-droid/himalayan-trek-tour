@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himalayan Trek & Tour - Uttarakhand Tourism, Trekking & Cultural Experiences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .nav-sticky {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+        }
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="scroll-smooth">
+    
+    <!-- Top Bar -->
+    <div class="bg-gray-800 text-white py-2">
+        <div class="container mx-auto px-4 flex justify-between items-center text-sm">
+            <div class="flex gap-4">
+                <a href="tel:+1234567890" class="hover:text-gray-300"><i class="fas fa-phone mr-1"></i> +123 456 7890</a>
+                <a href="mailto:info@himalayantrekandtour.com" class="hover:text-gray-300"><i class="fas fa-envelope mr-1"></i> info@himalayantrekandtour.com</a>
+            </div>
+            <div class="flex gap-3">
+                <a href="#" class="hover:text-gray-300"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-gray-300"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-gray-300"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="hover:text-gray-300"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-sticky">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-purple-600">
+                    <i class="fas fa-mountain"></i> Himalayan Trek & Tour
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex gap-6 items-center">
+                    <a href="#home" class="hover:text-purple-600 font-medium">Home</a>
+                    <div class="relative group">
+                        <button class="hover:text-purple-600 font-medium">Tourism <i class="fas fa-chevron-down text-xs"></i></button>
+                        <div class="hidden group-hover:block absolute top-full left-0 bg-white shadow-lg rounded-lg mt-2 py-2 w-48">
+                            <a href="#destinations" class="block px-4 py-2 hover:bg-gray-100">Destinations</a>
+                            <a href="#packages" class="block px-4 py-2 hover:bg-gray-100">Tour Packages</a>
+                            <a href="#hotels" class="block px-4 py-2 hover:bg-gray-100">Hotels</a>
+                            <a href="#treks" class="block px-4 py-2 hover:bg-gray-100">Treks</a>
+                        </div>
+                    </div>
+                    <a href="#villages" class="hover:text-purple-600 font-medium">Villages</a>
+                    <a href="#education" class="hover:text-purple-600 font-medium">Education</a>
+                    <a href="#culture" class="hover:text-purple-600 font-medium">Culture</a>
+                    <a href="#shop" class="hover:text-purple-600 font-medium">Shop</a>
+                    <a href="#blog" class="hover:text-purple-600 font-medium">Blog</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-4">
+                <a href="#home" class="block py-2 hover:text-purple-600">Home</a>
+                <a href="#destinations" class="block py-2 hover:text-purple-600">Destinations</a>
+                <a href="#packages" class="block py-2 hover:text-purple-600">Tour Packages</a>
+                <a href="#villages" class="block py-2 hover:text-purple-600">Villages</a>
+                <a href="#education" class="block py-2 hover:text-purple-600">Education</a>
+                <a href="#culture" class="block py-2 hover:text-purple-600">Culture</a>
+                <a href="#shop" class="block py-2 hover:text-purple-600">Shop</a>
+                <a href="#blog" class="block py-2 hover:text-purple-600">Blog</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Himalayan Trek & Tour</h1>
+                <p class="text-xl mb-8">Your gateway to Uttarakhand's majestic Himalayas - Discover treks, tours, culture, and authentic mountain experiences</p>
+                <div class="flex gap-4 justify-center">
+                    <a href="#packages" class="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition">Explore Tours</a>
+                    <a href="#destinations" class="border-2 border-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-purple-600 transition">View Destinations</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="card-hover bg-white p-6 rounded-lg">
+                    <div class="text-4xl font-bold text-purple-600 mb-2">300+</div>
+                    <div class="text-gray-600">Destinations</div>
+                </div>
+                <div class="card-hover bg-white p-6 rounded-lg">
+                    <div class="text-4xl font-bold text-purple-600 mb-2">1200+</div>
+                    <div class="text-gray-600">Hotels</div>
+                </div>
+                <div class="card-hover bg-white p-6 rounded-lg">
+                    <div class="text-4xl font-bold text-purple-600 mb-2">75+</div>
+                    <div class="text-gray-600">Treks</div>
+                </div>
+                <div class="card-hover bg-white p-6 rounded-lg">
+                    <div class="text-4xl font-bold text-purple-600 mb-2">90+</div>
+                    <div class="text-gray-600">Tour Packages</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Destinations -->
+    <section id="destinations" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Top Destinations in Uttarakhand</h2>
+            <p class="text-center text-gray-600 mb-12">Explore the most beautiful places in Devbhoomi</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-r from-blue-400 to-blue-600 flex items-center justify-center">
+                        <i class="fas fa-mountain text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Kedarnath</h3>
+                        <p class="text-gray-600 mb-4">One of the Char Dham pilgrimage sites, nestled in the majestic Garhwal Himalayas at 3,583 meters.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:underline">Explore <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-r from-green-400 to-green-600 flex items-center justify-center">
+                        <i class="fas fa-spa text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Rishikesh</h3>
+                        <p class="text-gray-600 mb-4">The Yoga Capital of the World, famous for river rafting, Beatles Ashram, and spiritual experiences.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:underline">Explore <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-r from-orange-400 to-orange-600 flex items-center justify-center">
+                        <i class="fas fa-snowflake text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Nainital</h3>
+                        <p class="text-gray-600 mb-4">The Lake District of India, featuring the beautiful Naini Lake surrounded by seven hills.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:underline">Explore <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8">
+                <a href="#" class="bg-purple-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-purple-700 transition inline-block">View All Destinations</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Packages -->
+    <section id="packages" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Uttarakhand Tour Packages</h2>
+            <p class="text-center text-gray-600 mb-12">Handpicked travel itineraries for unforgettable Himalayan experiences</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-hiking text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold">Kedarkantha Trek</h3>
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">₹11,900</span>
+                        </div>
+                        <p class="text-gray-600 mb-2"><i class="fas fa-calendar mr-2"></i>5 Days / 4 Nights</p>
+                        <p class="text-gray-600 mb-4">One of the most popular winter treks offering stunning views of snow-capped Himalayan peaks.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:underline">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-br from-teal-400 to-blue-500 flex items-center justify-center">
+                        <i class="fas fa-campground text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold">Deoriatal Camping</h3>
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">₹2,900</span>
+                        </div>
+                        <p class="text-gray-600 mb-2"><i class="fas fa-calendar mr-2"></i>3 Days / 2 Nights</p>
+                        <p class="text-gray-600 mb-4">Camp beside the pristine Deoriatal lake with spectacular views of Chaukhamba peaks.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:underline">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center">
+                        <i class="fas fa-om text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold">Char Dham Yatra</h3>
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-semibold">₹121,000</span>
+                        </div>
+                        <p class="text-gray-600 mb-2"><i class="fas fa-calendar mr-2"></i>12 Days/ 11 Nights</p>
+                        <p class="text-gray-600 mb-4">Visit the four sacred shrines - Yamunotri, Gangotri, Kedarnath, and Badrinath.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:underline">View Details <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Villages Database -->
+    <section id="villages" class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold mb-4">Uttarakhand Villages</h2>
+                    <p class="text-gray-600">Browse demographic data, photos, and connect with people from 16,793 villages across Uttarakhand</p>
+                </div>
+
+                <div class="bg-gradient-to-r from-purple-500 to-indigo-600 rounded-2xl p-8 text-white shadow-xl">
+                    <div class="grid md:grid-cols-2 gap-8 mb-8">
+                        <div class="text-center">
+                            <div class="text-5xl font-bold mb-2">16,793</div>
+                            <div class="text-purple-100">Villages Listed</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-5xl font-bold mb-2">3,000+</div>
+                            <div class="text-purple-100">Photos by Users</div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg p-6">
+                        <div class="flex gap-2">
+                            <input type="text" placeholder="Search your Uttarakhand village..." class="flex-1 px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-purple-400">
+                            <button class="bg-purple-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-purple-700 transition">
+                                <i class="fas fa-search"></i> Search
+                            </button>
+                        </div>
+                        <div class="mt-4 text-gray-600 text-sm">
+                            <i class="fas fa-info-circle mr-1"></i> Find demographic data, upload photos, and connect with people from your village
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Directory -->
+    <section id="education" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Education in Uttarakhand</h2>
+            <p class="text-center text-gray-600 mb-12">Discover top schools and colleges in Dehradun, Nainital, and across Uttarakhand</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div class="card-hover bg-white rounded-lg p-6 shadow-lg text-center">
+                    <div class="feature-icon bg-blue-100 text-blue-600">
+                        <i class="fas fa-school text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Schools</h3>
+                    <p class="text-gray-600 mb-4">Browse top schools including The Doon School, Welham Girls, and other prestigious institutions</p>
+                    <a href="#" class="text-purple-600 font-semibold hover:underline">View Schools <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg p-6 shadow-lg text-center">
+                    <div class="feature-icon bg-green-100 text-green-600">
+                        <i class="fas fa-university text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Colleges</h3>
+                    <p class="text-gray-600 mb-4">Explore colleges and universities in Dehradun, Nainital, Roorkee, and other cities</p>
+                    <a href="#" class="text-purple-600 font-semibold hover:underline">View Colleges <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg p-6 shadow-lg text-center">
+                    <div class="feature-icon bg-purple-100 text-purple-600">
+                        <i class="fas fa-child text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pre-Schools</h3>
+                    <p class="text-gray-600 mb-4">Find the best pre-schools and early childhood education centers across Uttarakhand</p>
+                    <a href="#" class="text-purple-600 font-semibold hover:underline">View Pre-Schools <i class="fas fa-arrow-right ml-1"></i></a>
+                </div>
+            </div>
+
+            <!-- Featured Schools -->
+            <div class="bg-white rounded-lg p-6 shadow-lg">
+                <h3 class="text-2xl font-bold mb-6">Featured Schools in Uttarakhand</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="flex gap-4 border-b pb-4">
+                        <div class="w-24 h-24 bg-gradient-to-br from-blue-400 to-blue-600 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-graduation-cap text-white text-3xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">The Doon School, Dehradun</h4>
+                            <p class="text-sm text-gray-600 mb-2">Established in 1935, one of India's most prestigious all-boys boarding schools in Dehradun.</p>
+                            <a href="#" class="text-purple-600 text-sm font-semibold hover:underline">Learn More →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-4 border-b pb-4">
+                        <div class="w-24 h-24 bg-gradient-to-br from-green-400 to-green-600 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-book-open text-white text-3xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">Welham Girls' School, Dehradun</h4>
+                            <p class="text-sm text-gray-600 mb-2">Premier girls' boarding school founded in 1957, known for academic excellence and holistic education.</p>
+                            <a href="#" class="text-purple-600 text-sm font-semibold hover:underline">Learn More →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture & Heritage -->
+    <section id="culture" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Uttarakhand Culture & Heritage</h2>
+            <p class="text-center text-gray-600 mb-12">Discover the rich Garhwali and Kumaoni traditions, festivals, and rituals</p>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="card-hover bg-white rounded-lg p-6 shadow-lg text-center">
+                    <div class="feature-icon bg-orange-100 text-orange-600 mx-auto">
+                        <i class="fas fa-drum text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Festivals</h3>
+                    <p class="text-sm text-gray-600 mb-3">Explore Harela, Phool Dei, Nanda Devi Mela, and other traditional celebrations</p>
+                    <a href="#" class="text-purple-600 text-sm font-semibold hover:underline">Learn More →</a>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg p-6 shadow-lg text-center">
+                    <div class="feature-icon bg-red-100 text-red-600 mx-auto">
+                        <i class="fas fa-om text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Rituals</h3>
+                    <p class="text-sm text-gray-600 mb-3">Ancient Pahadi customs, Jagar ceremonies, and spiritual practices</p>
+                    <a href="#" class="text-purple-600 text-sm font-semibold hover:underline">Learn More →</a>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg p-6 shadow-lg text-center">
+                    <div class="feature-icon bg-yellow-100 text-yellow-600 mx-auto">
+                        <i class="fas fa-palette text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Arts & Crafts</h3>
+                    <p class="text-sm text-gray-600 mb-3">Aipan art, wood carving, ringal crafts, and traditional handicrafts</p>
+                    <a href="#" class="text-purple-600 text-sm font-semibold hover:underline">Learn More →</a>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg p-6 shadow-lg text-center">
+                    <div class="feature-icon bg-pink-100 text-pink-600 mx-auto">
+                        <i class="fas fa-music text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Music & Dance</h3>
+                    <p class="text-sm text-gray-600 mb-3">Chholiya, Langvir Nritya, and traditional Garhwali-Kumaoni folk music</p>
+                    <a href="#" class="text-purple-600 text-sm font-semibold hover:underline">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Pahadi Products</h2>
+            <p class="text-center text-gray-600 mb-12">Authentic Uttarakhand handicrafts and traditional products</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-br from-red-400 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-mug-hot text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Pahadi Mugs</h3>
+                        <p class="text-gray-600 mb-4">Exclusive handcrafted mugs celebrating the spirit of Uttarakhand with Garhwali-Kumaoni designs</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">₹299</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition">
+                                <i class="fas fa-shopping-cart mr-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-indigo-500 flex items-center justify-center">
+                        <i class="fas fa-tshirt text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Pahadi T-Shirts</h3>
+                        <p class="text-gray-600 mb-4">Premium quality t-shirts and hoodies featuring Uttarakhand cultural motifs and slogans</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">₹599</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition">
+                                <i class="fas fa-shopping-cart mr-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-teal-500 flex items-center justify-center">
+                        <i class="fas fa-magnet text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Pahadi Magnets & Badges</h3>
+                        <p class="text-gray-600 mb-4">Colorful fridge magnets featuring Uttarakhand's iconic landmarks and Pahadi culture</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-purple-600">₹149</span>
+                            <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition">
+                                <i class="fas fa-shopping-cart mr-2"></i>Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8">
+                <a href="#" class="bg-purple-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-purple-700 transition inline-block">View All Pahadi Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog/Articles -->
+    <section id="blog" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Recent Articles</h2>
+            <p class="text-center text-gray-600 mb-12">Stories, guides, and insights about Uttarakhand</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-mountain text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">
+                            <i class="fas fa-calendar mr-1"></i> Feb 5, 2026
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">10 Most Underrated Treks in Uttarakhand</h3>
+                        <p class="text-gray-600 mb-4">Discover hidden trekking gems in the Himalayas that offer breathtaking views and unforgettable adventures...</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:underline">Read More <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+
+                <article class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-rose-600 flex items-center justify-center">
+                        <i class="fas fa-seedling text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">
+                            <i class="fas fa-calendar mr-1"></i> Feb 3, 2026
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">The Blooming Buransh of Uttarakhand</h3>
+                        <p class="text-gray-600 mb-4">Spring brings vibrant red Buransh flowers across Uttarakhand hills with spectacular wildflower displays...</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:underline">Read More <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+
+                <article class="card-hover bg-white rounded-lg overflow-hidden shadow-lg">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-red-600 flex items-center justify-center">
+                        <i class="fas fa-water text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">
+                            <i class="fas fa-calendar mr-1"></i> Jan 28, 2026
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">Rafting in Rishikesh - Complete Guide</h3>
+                        <p class="text-gray-600 mb-4">Everything you need to know about river rafting in Rishikesh, the adventure capital of India...</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:underline">Read More <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="text-center mt-8">
+                <a href="#" class="bg-purple-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-purple-700 transition inline-block">View All Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-gradient-to-r from-purple-600 to-indigo-600 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-4">Stay Updated</h2>
+                <p class="mb-8">Subscribe to our newsletter for travel tips, deals, and latest updates</p>
+                <div class="flex gap-2 max-w-lg mx-auto">
+                    <input type="email" placeholder="Your email address" class="flex-1 px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-white">
+                    <button class="bg-white text-purple-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Himalayan Trek & Tour</h3>
+                    <p class="text-gray-400 mb-4">Your trusted partner for Uttarakhand adventures - Discover the best treks, tours, culture, and Himalayan experiences since 2003.</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="bg-gray-800 p-2 rounded hover:bg-purple-600 transition"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="bg-gray-800 p-2 rounded hover:bg-purple-600 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="bg-gray-800 p-2 rounded hover:bg-purple-600 transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="bg-gray-800 p-2 rounded hover:bg-purple-600 transition"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#destinations" class="hover:text-white">Destinations</a></li>
+                        <li><a href="#packages" class="hover:text-white">Tour Packages</a></li>
+                        <li><a href="#villages" class="hover:text-white">Villages</a></li>
+                        <li><a href="#education" class="hover:text-white">Education</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4">Explore</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#culture" class="hover:text-white">Culture</a></li>
+                        <li><a href="#shop" class="hover:text-white">Shop</a></li>
+                        <li><a href="#blog" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>120, Indira Nagar, Dehradun, Uttarakhand - 248006</li>
+                        <li><i class="fas fa-phone mr-2"></i>+91 123 456 7890</li>
+                        <li><i class="fas fa-envelope mr-2"></i>info@himalayantrekandtour.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Himalayan Trek & Tour. All rights reserved. | <a href="#" class="hover:text-white">Privacy Policy</a> | <a href="#" class="hover:text-white">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                        // Close mobile menu if open
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
